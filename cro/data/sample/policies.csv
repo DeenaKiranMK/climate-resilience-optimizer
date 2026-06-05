@@ -1,0 +1,7 @@
+policy_id,name,applies_to,adaptation_type,max_budget_musd,effectiveness
+P001,Port Seawall and Surge Barrier,A001,hard_protection,160,0.72
+P002,Elevate Coastal Road Segments,A002,elevation,80,0.58
+P003,Substation Floodproofing,A003,floodproofing,70,0.66
+P004,Hospital Backup Microgrid,A004,redundancy,95,0.61
+P005,Pump Station Waterproofing,A005,floodproofing,45,0.54
+P006,Shoreline Housing Managed Retreat,A006,relocation,120,0.77

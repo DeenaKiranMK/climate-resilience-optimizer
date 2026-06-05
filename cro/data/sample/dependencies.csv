@@ -1,0 +1,7 @@
+source_asset_id,target_asset_id,dependency_type,strength
+A001,A003,power_supply,0.84
+A002,A001,freight_access,0.74
+A004,A003,power_supply,0.91
+A005,A003,power_supply,0.76
+A006,A002,evacuation_access,0.69
+A004,A005,water_supply,0.55

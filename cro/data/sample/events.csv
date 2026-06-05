@@ -1,0 +1,5 @@
+event_id,name,year,hazard_type,asset_id,damage_musd,downtime_days
+E001,Cyclone Vardah,2016,storm_surge,A001,38,9
+E002,North-East Monsoon Flood,2021,flood,A002,18,6
+E003,Coastal Inundation,2023,sea_level_rise,A006,11,12
+E004,Grid Heat Stress,2024,heatwave,A003,7,2

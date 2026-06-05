@@ -1,0 +1,5 @@
+hazard_id,name,type,scenario,probability,intensity,radius_km,latitude,longitude
+H001,2050 Sea-level Rise,sea_level_rise,ssp245_2050,0.82,0.78,12,13.055,80.295
+H002,Extreme Monsoon Flood,flood,ssp245_2050,0.69,0.72,8,13.040,80.275
+H003,Urban Heatwave,heatwave,ssp245_2050,0.74,0.64,18,13.065,80.250
+H004,Cyclone Storm Surge,storm_surge,ssp245_2050,0.46,0.88,10,13.078,80.305

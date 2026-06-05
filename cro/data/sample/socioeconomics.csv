@@ -1,0 +1,4 @@
+zone_id,name,latitude,longitude,vulnerability_index,median_income_usd,elderly_share
+Z001,Port Workers Zone,13.080,80.289,0.72,14800,0.11
+Z002,Shoreline Settlement,13.027,80.301,0.91,9200,0.14
+Z003,Hospital Catchment,13.061,80.247,0.63,19000,0.17

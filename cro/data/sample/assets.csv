@@ -1,0 +1,7 @@
+asset_id,name,type,latitude,longitude,replacement_cost_musd,criticality,population_served
+A001,Harbor Port Terminal,port,13.0832,80.2938,460,0.96,1800000
+A002,Coastal Arterial Road,road,13.0524,80.2821,120,0.78,650000
+A003,North Grid Substation,power,13.0951,80.2712,210,0.91,1100000
+A004,Central Hospital District,healthcare,13.0628,80.2461,330,0.94,950000
+A005,Freshwater Pumping Station,water,13.0377,80.2619,150,0.87,720000
+A006,Low-income Shoreline Housing,housing,13.0253,80.3002,90,0.89,310000
